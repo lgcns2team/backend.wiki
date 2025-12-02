@@ -55,3 +55,14 @@ git checkout -b hotfix/war-bug
 | **chore** | 빌드/패키지/배포 설정 변경 |
 | **revert** | 이전 커밋 되돌리기 |
 
+- commit message 예시
+```
+feat: 전쟁 엔티티 생성 API 구현
+fix: JWT 재발급 만료시간 계산 오류 수정
+hotfix: 배포 후 결제 실패 문제 해결
+refactor: 트랜잭션 처리 로직 서비스 계층으로 분리
+docs: 로그인/회원가입 API 명세 업데이트
+test: 알림 발송 서비스 단위 테스트 추가
+chore: dependency 버전 업데이트
+revert: 전쟁 엔티티 생성 API 구현 커밋 되돌림
+```
